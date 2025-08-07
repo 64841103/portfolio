@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>الشيف مهدي | الملف المهني</title>
+<style>
+body {
+font-family: 'Cairo', sans-serif;
+margin: 0;
+padding: 0;
+background-color: #fdfdfd;
+color: #333;
+direction: rtl;
+}
+header {
+background-color: #800000;
+color: white;
+padding: 2rem;
+text-align: center;
+}
+section {
+padding: 2rem;
+max-width: 800px;
+margin: auto;
+}
+h1, h2 {
+font-family: 'Cairo', sans-serif;
+}
+ul {
+list-style: none;
+padding: 0;
+}
+li {
+margin-bottom: 0.5rem;
+}
+form {
+display: flex;
+flex-direction: column;
+}
+input, textarea {
+margin-bottom: 1rem;
+padding: 0.5rem;
+font-size: 1rem;
+}
+button {
+padding: 0.7rem;
+background-color: #800000;
+color: white;
+border: none;
+cursor: pointer;
+}
+footer {
+text-align: center;
+padding: 1rem;
+background-color: #eee;
+font-size: 0.9rem;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>الشيف مهدي</h1>
+<p>ابتكار. دقة. شغف.</p>
+</header>
+
+<section id="about">
+<h2>من أنا</h2>
+<p>أنا مهدي، شيف محترف من مدينة مراكش، أدمج بين الأصالة والابتكار في كل طبق. أمتلك خبرة تفوق التسع سنوات في إدارة المطابخ، وتدريب الفرق، وتقديم تجارب طهي لا تُنسى. أتخصص في المأكولات المتوسطية والمزج بين الثقافات، مع اهتمام دقيق بالتفاصيل واحترام عميق للمكونات.</p>
+</section>
+
+<section id="gallery">
+<h2>أطباقي المميزة</h2>
+<ul>
+<li>لحم الضأن المتبل بالهريسة مع صلصة الرمان</li>
+<li>أخطبوط مشوي مع أيولي الزعفران</li>
+<li>ريزوتو بالليمون المحفوظ والروبيان المشوي</li>
+<li>ميل فوي بالفستق وماء الورد</li>
+</ul>
+<p><em>[أضف صور الأطباق هنا]</em></p>
+</section>
+
+<section id="resume">
+<h2>السيرة الذاتية والشهادات</h2>
+<p><a href="#">تحميل السيرة الذاتية كاملة</a></p>
+<ul>
+<li>شهادة فنون الطهي – المدرسة الفندقية بمراكش</li>
+<li>شهادة HACCP المتقدمة وسلامة المطبخ</li>
+<li>قيادة في الضيافة – معهد الخليج للطهي</li>
+</ul>
+</section>
+
+<section id="contact">
+<h2>تواصل معي</h2>
+<p>هل ترغب في التعاون أو التوظيف؟ يسعدني التواصل معك.</p>
+<form>
+<label for="name">الاسم:</label>
+<input type="text" id="name" name="name" />
+
+<label for="email">البريد الإلكتروني:</label>
+<input type="email" id="email" name="email" />
+
+<label for="message">الرسالة:</label>
+<textarea id="message" name="message" rows="5"></textarea>
+
+<button type="submit">إرسال</button>
+</form>
+</section>
+
+<footer>
+<p>&copy; 2025 الشيف مهدي. جميع الحقوق محفوظة.</p>
+</footer>
+
+</body>
+</html>
